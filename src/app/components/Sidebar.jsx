@@ -19,6 +19,14 @@ export default function Sidebar() {
       name: "Reviews",
       path: "/review",
     },
+    {
+        name: "Faq",
+        path: "/faq",
+    },
+    {
+        name: "Contacts",
+        path: "/contacts",
+    }
   ];
 
   return (

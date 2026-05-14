@@ -32,3 +32,13 @@ export type Post = Prisma.PostModel
  * 
  */
 export type Review = Prisma.ReviewModel
+/**
+ * Model Faq
+ * 
+ */
+export type Faq = Prisma.FaqModel
+/**
+ * Model Contact
+ * 
+ */
+export type Contact = Prisma.ContactModel

@@ -11,4 +11,6 @@
 export type * from './models/User'
 export type * from './models/Post'
 export type * from './models/Review'
+export type * from './models/Faq'
+export type * from './models/Contact'
 export type * from './commonInputTypes'
